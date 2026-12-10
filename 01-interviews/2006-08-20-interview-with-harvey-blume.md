@@ -74,4 +74,4 @@ IDEAS: How do you defend against pessimism?
 
 SOROS: I am rather pessimistic. But I’m optimistic, too, because it’s possible to do something about it. We are a democracy, and can correct our mistakes. We can change our policy. We still are an open society. That makes me hopeful.
 
-Harvey Blume is a writer based in Cambridge. His interviews appear regularly in Ideas. E-mail [[email protected]](/cdn-cgi/l/email-protection).
+Harvey Blume is a writer based in Cambridge. His interviews appear regularly in Ideas. E-mail [email address not preserved in the source page].
