@@ -112,4 +112,4 @@ But I may be too rational in my analysis. The European Union is conflated with t
 
 I should like to end by emphasizing how important the European Union is not only for Europe, but for the world. The EU was meant to be the embodiment of the principles of open society. That means that perfect knowledge is unattainable. Nobody is free of prejudices and misconceptions; nobody should be blamed for having made mistakes. The blame or Schuld begins only when a mistake or misconception is identified but not corrected. That is when the principles on which the European Union was built are violated. It is in that spirit that Germany should agree to Eurobonds and save the European Union.
 
-DISCLAIMER: Exclusive rights to publication of this text are held by Project Syndicate. To inquire about republishing please contact Project Syndicate at [[email protected]](/cdn-cgi/l/email-protection#debdb1b3b3bbb0aabfaca79eaeacb1ada7b0f0b1acb9).
+DISCLAIMER: Exclusive rights to publication of this text are held by Project Syndicate. To inquire about republishing please contact Project Syndicate at [commentary@prosyn.org](mailto:commentary@prosyn.org).
