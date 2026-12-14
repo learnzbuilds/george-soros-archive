@@ -8,13 +8,13 @@ Rows in the first section link to exact lines of full texts held in this repo. L
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. The status column says whether a row is his own account, a colleague's, or reporting.
 
-**30 episodes** across 3 sections.
+**36 episodes** across 3 sections.
 
 ## Sections
 
 - [Soros in his own words (full text in this repo) (13)](#soros-in-his-own-words-full-text-in-this-repo)
 - [Life and career episodes from reference works and reporting (12)](#life-and-career-episodes-from-reference-works-and-reporting)
-- [Small moments: neighbors, family, coworkers, chance meetings (5)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (11)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Soros in his own words (full text in this repo)
 
@@ -55,8 +55,14 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 
 | Date | Episode | Verification status | Summary | Source |
 | --- | --- | --- | --- | --- |
+| 1920s–30s | The Plank, nailed up in a Siberian camp | Soros's firsthand account · Soros on Soros | Soros remembered his father bringing home copies of The Plank, a handwritten paper Tivadar edited in a Siberian POW camp and nailed to a plank while the authors hid behind it to hear readers. | [Soros on Soros chapter (PDF)](https://www.georgesoros.com/wp-content/uploads/2017/10/soros_on_soros-chap-2-2017_10_05.pdf) |
 | 1940s | Profiteroles at Quaglino's | Biography excerpt | As a waiter at Quaglino's in London, the broke student wasn't too proud to eat the leftover profiteroles. | [Salon](https://www.salon.com/2001/03/27/soros_2/) |
+| 1950s | Seeing Popper only twice | Soros's firsthand account | Popper wasn't his regular teacher; Soros wrote essays for him, was encouraged when they met at Popper's home, and saw him no more than twice. | [Soros on Soros chapter (PDF)](https://www.georgesoros.com/wp-content/uploads/2017/10/soros_on_soros-chap-2-2017_10_05.pdf) |
 | 1970s–1990s | 'His back starts killing him' | Son's account · quoted in reporting | His son Robert said his father would offer grand theories for a trade, but as a kid Robert thought half of it was nonsense: Soros changed positions because his back went into spasm, an early warning sign. | [HumbleDollar](https://humbledollar.com/2018/12/intuitively-wrong/) · [Jordan Pine (longer quote)](http://www.jordanpine.com/2021/06/the-theories-of-soros.html) |
 | 1990s | 'I changed my mind, and made an absolute fortune' | Reported exchange | Jean-Manuel Rozan once spent an afternoon arguing with a vehemently bearish Soros. The market boomed. Two years later Rozan ran into Soros at a tennis tournament and asked if he remembered; Soros said he had changed his mind and made a fortune. | [Jordan Pine](http://www.jordanpine.com/2021/06/the-theories-of-soros.html) |
+| 1990s | Tennis on the ex-wife's indoor court | Firsthand account by philosopher Colin McGinn | Visiting Soros in Southampton, Colin McGinn noticed the only other house in view; Soros said that was his too, now his ex-wife's, and it was where they'd play on the indoor court. | [Colin McGinn](https://colinmcginn.net/george-soros-and-me/) |
+| 1990s | A handwritten letter to a philosopher | Firsthand account by Colin McGinn | After meeting McGinn, Soros sent him a handwritten letter; McGinn later asked to fly first class, reasoning a billionaire who wants your company shouldn't book you economy. | [Colin McGinn](https://colinmcginn.net/george-soros-and-me/) |
 | 1992-10-24 | Leaving the house for tennis into a wall of press | Reporting | A month after Black Wednesday, Soros stepped out of his London house to play tennis and was surrounded by journalists and photographers. | [Vivek Kaul](https://vivekkaul.com/2013/04/19/reuters-bumps-off-george-soros-turns-out-he-is-alive-and-supposedly-shorting-gold/) |
+| 2000s | Son Alex wanted Big Macs | Son's account · New York Times profile | Alexander Soros said he sometimes dreamed of a subdivision where he could play street football: when all you're fed is vichyssoise you want Big Macs. | [Dealbreaker on the NYT profile](https://dealbreaker.com/2010/06/inside-george-soros-famed-currency-trade) |
 | 2013-04 | Reuters runs his obituary by mistake | Reporting | Reuters accidentally published a 1,122-word pre-written obituary of Soros while he was alive. | [Vivek Kaul](https://vivekkaul.com/2013/04/19/reuters-bumps-off-george-soros-turns-out-he-is-alive-and-supposedly-shorting-gold/) |
+| 2020-08 | 'People do not know me' | Interview scene | Sitting in his flower garden on Long Island before turning 90, Soros said his lingering worry was that people do not know him. | [georgesoros.com](https://www.georgesoros.com/2020/08/11/the-great-anticipator/) |
