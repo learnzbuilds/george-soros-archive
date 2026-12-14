@@ -8,13 +8,13 @@ Rows in the first section link to exact lines of full texts held in this repo. L
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. The status column says whether a row is his own account, a colleague's, or reporting.
 
-**36 episodes** across 3 sections.
+**38 episodes** across 3 sections.
 
 ## Sections
 
 - [Soros in his own words (full text in this repo) (13)](#soros-in-his-own-words-full-text-in-this-repo)
 - [Life and career episodes from reference works and reporting (12)](#life-and-career-episodes-from-reference-works-and-reporting)
-- [Small moments: neighbors, family, coworkers, chance meetings (11)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (13)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Soros in his own words (full text in this repo)
 
@@ -57,6 +57,8 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 | --- | --- | --- | --- | --- |
 | 1920s–30s | The Plank, nailed up in a Siberian camp | Soros's firsthand account · Soros on Soros | Soros remembered his father bringing home copies of The Plank, a handwritten paper Tivadar edited in a Siberian POW camp and nailed to a plank while the authors hid behind it to hear readers. | [Soros on Soros chapter (PDF)](https://www.georgesoros.com/wp-content/uploads/2017/10/soros_on_soros-chap-2-2017_10_05.pdf) |
 | 1940s | Profiteroles at Quaglino's | Biography excerpt | As a waiter at Quaglino's in London, the broke student wasn't too proud to eat the leftover profiteroles. | [Salon](https://www.salon.com/2001/03/27/soros_2/) |
+| 1940s | Stories at the public pool | Soros's account as retold | After school young George swam at a Budapest public pool, where his father told him the stories of his life as a continuing narrative. | [georgesoros.com](https://www.georgesoros.com/2020/08/11/the-great-anticipator/) |
+| 1944 | Tivadar's morning swim at the Rudas Baths | Father's memoir as reviewed | Tivadar's memoir describes crossing the Danube at 7 every morning in 1944 to swim at the Rudas Baths, even with the city under German occupation. | [NYRB review](https://www.nybooks.com/articles/2001/11/15/artful-dodger/) |
 | 1950s | Seeing Popper only twice | Soros's firsthand account | Popper wasn't his regular teacher; Soros wrote essays for him, was encouraged when they met at Popper's home, and saw him no more than twice. | [Soros on Soros chapter (PDF)](https://www.georgesoros.com/wp-content/uploads/2017/10/soros_on_soros-chap-2-2017_10_05.pdf) |
 | 1970s–1990s | 'His back starts killing him' | Son's account · quoted in reporting | His son Robert said his father would offer grand theories for a trade, but as a kid Robert thought half of it was nonsense: Soros changed positions because his back went into spasm, an early warning sign. | [HumbleDollar](https://humbledollar.com/2018/12/intuitively-wrong/) · [Jordan Pine (longer quote)](http://www.jordanpine.com/2021/06/the-theories-of-soros.html) |
 | 1990s | 'I changed my mind, and made an absolute fortune' | Reported exchange | Jean-Manuel Rozan once spent an afternoon arguing with a vehemently bearish Soros. The market boomed. Two years later Rozan ran into Soros at a tennis tournament and asked if he remembered; Soros said he had changed his mind and made a fortune. | [Jordan Pine](http://www.jordanpine.com/2021/06/the-theories-of-soros.html) |
