@@ -1,5 +1,7 @@
 # George Soros Archive
 
+- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 25 sourced episodes with verification status.
+
 A structured Markdown archive of George Soros's public speeches, essays, op-eds, interviews and Quantum Fund-era market writing (1984–2023), plus an index of his books and of profiles written about him. Same layout as [warren-buffett-archive](https://github.com/dmarlin-umich/warren-buffett-archive).
 
 ## Counts (honest)
