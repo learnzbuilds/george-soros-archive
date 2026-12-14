@@ -8,12 +8,13 @@ Rows in the first section link to exact lines of full texts held in this repo. L
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. The status column says whether a row is his own account, a colleague's, or reporting.
 
-**25 episodes** across 2 sections.
+**30 episodes** across 3 sections.
 
 ## Sections
 
 - [Soros in his own words (full text in this repo) (13)](#soros-in-his-own-words-full-text-in-this-repo)
 - [Life and career episodes from reference works and reporting (12)](#life-and-career-episodes-from-reference-works-and-reporting)
+- [Small moments: neighbors, family, coworkers, chance meetings (5)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Soros in his own words (full text in this repo)
 
@@ -49,3 +50,13 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 | 1987-10 | Telling Fortune stocks wouldn't fall | Biography excerpt | In a Fortune cover story just before October 1987, Soros said the U.S. market would not fall. Days later it crashed. | [Salon](https://www.salon.com/2001/03/27/soros_2/) |
 | 1992-09-16 | Druckenmiller's idea, Soros's size | Colleague's account | Scott Bessent said shorting sterling was Druckenmiller's idea and Soros pushed him to make it gigantic. | [Taipei Times (Guardian)](https://www.taipeitimes.com/News/editorials/archives/2010/08/23/2003481107) |
 | 2016-11 | Losing on the Trump election | Reporting | Returning to active trading, Quantum lost nearly $1 billion betting against markets after Trump's election. | [lovemoney](https://lovemoney.com/gallerylist/67158/george-soros-from-penniless-refugee-to-billionaire-investor) |
+
+## Small moments: neighbors, family, coworkers, chance meetings
+
+| Date | Episode | Verification status | Summary | Source |
+| --- | --- | --- | --- | --- |
+| 1940s | Profiteroles at Quaglino's | Biography excerpt | As a waiter at Quaglino's in London, the broke student wasn't too proud to eat the leftover profiteroles. | [Salon](https://www.salon.com/2001/03/27/soros_2/) |
+| 1970s–1990s | 'His back starts killing him' | Son's account · quoted in reporting | His son Robert said his father would offer grand theories for a trade, but as a kid Robert thought half of it was nonsense: Soros changed positions because his back went into spasm, an early warning sign. | [HumbleDollar](https://humbledollar.com/2018/12/intuitively-wrong/) · [Jordan Pine (longer quote)](http://www.jordanpine.com/2021/06/the-theories-of-soros.html) |
+| 1990s | 'I changed my mind, and made an absolute fortune' | Reported exchange | Jean-Manuel Rozan once spent an afternoon arguing with a vehemently bearish Soros. The market boomed. Two years later Rozan ran into Soros at a tennis tournament and asked if he remembered; Soros said he had changed his mind and made a fortune. | [Jordan Pine](http://www.jordanpine.com/2021/06/the-theories-of-soros.html) |
+| 1992-10-24 | Leaving the house for tennis into a wall of press | Reporting | A month after Black Wednesday, Soros stepped out of his London house to play tennis and was surrounded by journalists and photographers. | [Vivek Kaul](https://vivekkaul.com/2013/04/19/reuters-bumps-off-george-soros-turns-out-he-is-alive-and-supposedly-shorting-gold/) |
+| 2013-04 | Reuters runs his obituary by mistake | Reporting | Reuters accidentally published a 1,122-word pre-written obituary of Soros while he was alive. | [Vivek Kaul](https://vivekkaul.com/2013/04/19/reuters-bumps-off-george-soros-turns-out-he-is-alive-and-supposedly-shorting-gold/) |
